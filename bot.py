@@ -10,8 +10,8 @@ import schedule
 import threading
 
 # ── Config ────────────────────────────────────────────────────────────────────
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "YOUR_BOT_TOKEN_HERE")
-TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "YOUR_CHAT_ID_HERE")
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "8780813700:AAGFtnK3f5KpuUTC4mTzAAy70VDrVU5_CEY")
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "-1003792745502")
 CHECK_INTERVAL_MINUTES = 30
 SEEN_JOBS_FILE = "seen_jobs.json"
 
